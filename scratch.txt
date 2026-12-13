@@ -1,0 +1,2 @@
+Scratch notes: testing reflog recovery.
+This file was on a deleted branch.
