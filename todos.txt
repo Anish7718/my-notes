@@ -1,1 +1,3 @@
-TODO: read Git & GitHub Part 4
+TODO: read Git & GitHub Part 4 - Completed
+TODO: read Git & GitHub Part 5 - Completed
+TODO: read Git & GitHub Part 6 (in progress)
