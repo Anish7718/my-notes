@@ -1,1 +1,2 @@
 Day 1: Learning Git — version control starts here. Every change tracked.
+Day 2: Exploring diff, stash, and tags.
