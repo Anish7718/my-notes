@@ -1,1 +1,1 @@
-Day 1: Learning Git with RR Skillverse.
+Day 1: Git tracks every change you make.
