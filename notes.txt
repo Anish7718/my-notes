@@ -1,1 +1,1 @@
-Day 1: Learning Git — version control starts here.
+Day 1: Learning Git — version control starts here. Every change tracked.
