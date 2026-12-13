@@ -1,0 +1,2 @@
+Goal 1: Complete the Git & GitHub Foundation series.
+Goal 2: Push my notes to GitHub in Part 7.
